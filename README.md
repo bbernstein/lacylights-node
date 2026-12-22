@@ -1,3 +1,6 @@
+> [!CAUTION]
+> **This repository is deprecated and archived.** The LacyLights backend is now [lacylights-go](https://github.com/bbernstein/lacylights-go). This code is kept for reference only and gets no fixes, security updates or releases.
+
 <p align="center">
   <img src="resources/lacylights-logo-square.png" alt="LacyLights Logo" width="200"/>
 </p>
